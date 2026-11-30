@@ -1,9 +1,9 @@
 {
  "tracker": {
-  "version": 30,
-  "updated_at": "2026-11-26T12:08:24+03:00",
+  "version": 32,
+  "updated_at": "2026-11-30T20:38:41+03:00",
   "by": "claude session",
-  "note": "show Find Min under solved",
+  "note": "show Search in Rotated under solved",
   "summary": "31 problems done · 0/57 milestones",
   "stale": []
  },
@@ -46,18 +46,19 @@
    "p-binary-search": true,
    "p-search-a-2d-matrix": true,
    "p-koko-eating-bananas": true,
-   "p-find-minimum-in-rotated-sorted-array": true
+   "p-find-minimum-in-rotated-sorted-array": true,
+   "p-search-in-rotated-sorted-array": true
   },
   "notes": {},
   "recent": [
+   "p-search-in-rotated-sorted-array",
    "p-find-minimum-in-rotated-sorted-array",
    "p-koko-eating-bananas",
    "p-search-a-2d-matrix",
    "p-binary-search",
    "p-largest-rectangle-in-histogram",
    "p-car-fleet",
-   "p-daily-temperatures",
-   "p-generate-parentheses"
+   "p-daily-temperatures"
   ]
  }
 }
