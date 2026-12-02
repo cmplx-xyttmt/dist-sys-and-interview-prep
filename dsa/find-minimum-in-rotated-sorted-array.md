@@ -24,4 +24,9 @@ coded yet; left for the re-solve.
 **Missed insight:** when there's no target value, build the predicate from an element you
 already know the position of. The F/T table drawn on one example is how to find it.
 
-**Next re-solve:** owed (code; find the predicate cold, then the version with no special case).
+**Re-solve, 2026-12-02:** passed cold, first try, and went straight to the version with no
+special case: predicate `nums[i] > nums[-1]` (T...TF...F, flipped from the first solve),
+`left = -1`, `right = n - 1` (the last element is never greater than itself, so it is a
+known F), return `nums[right]`. 27k random rotations OK. Five lines of loop, no `if` after it.
+
+**Next re-solve:** none (passed cold).

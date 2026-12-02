@@ -42,7 +42,7 @@ end you return) rather than the find-the-element form.
 | [Binary Search](./binary-search.md) | boundary template, sentinels at -1 and n | 2026-10-25 | none (clean) |
 | [Search a 2D Matrix](./search-a-2d-matrix.md) | flatten row-major, boundary template | 2026-10-26, second version | none |
 | [Koko Eating Bananas](./koko-eating-bananas.md) | binary search on the answer, monotone predicate | 2026-10-28 | none (clean) |
-| [Find Minimum in Rotated Sorted Array](./find-minimum-in-rotated-sorted-array.md) | boundary template, compare with a fixed end | 2026-11-26, one hint | owed (code, predicate cold) |
+| [Find Minimum in Rotated Sorted Array](./find-minimum-in-rotated-sorted-array.md) | boundary template, compare with a fixed end | 2026-11-26, one hint, re-solved 2026-12-02 | none (re-solve passed cold) |
 | [Search in Rotated Sorted Array](./search-in-rotated-sorted-array.md) | find min, pick the run, second boundary search | 2026-11-30 | none (clean); single-search version optional |
 | [Kth Smallest Element in a Sorted Matrix](./kth-smallest-element-in-a-sorted-matrix.md) (extra, from Repovive) | binary search on the answer + count predicate | 2026-09-24, with hints | owed (O(n) staircase count required), paused |
 | [Arithmetic Slices](./arithmetic-slices.md) (extra, from Repovive) | cached maximal run; per-end counting | 2026-10-22, unaided | none (clean); holds the charging-argument frame |
