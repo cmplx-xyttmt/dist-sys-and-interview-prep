@@ -44,6 +44,7 @@ end you return) rather than the find-the-element form.
 | [Koko Eating Bananas](./koko-eating-bananas.md) | binary search on the answer, monotone predicate | 2026-10-28 | none (clean) |
 | [Find Minimum in Rotated Sorted Array](./find-minimum-in-rotated-sorted-array.md) | boundary template, compare with a fixed end | 2026-11-26, one hint, re-solved 2026-12-02 | none (re-solve passed cold) |
 | [Search in Rotated Sorted Array](./search-in-rotated-sorted-array.md) | find min, pick the run, second boundary search | 2026-11-30 | none (clean); single-search version optional |
+| [Time Based Key-Value Store](./time-based-key-value-store.md) | per-key sorted versions, last `<= t` | 2026-12-02 | none (clean) |
 | [Kth Smallest Element in a Sorted Matrix](./kth-smallest-element-in-a-sorted-matrix.md) (extra, from Repovive) | binary search on the answer + count predicate | 2026-09-24, with hints | owed (O(n) staircase count required), paused |
 | [Arithmetic Slices](./arithmetic-slices.md) (extra, from Repovive) | cached maximal run; per-end counting | 2026-10-22, unaided | none (clean); holds the charging-argument frame |
 | [Sum of Square Numbers](./sum-of-square-numbers.md) (extra) | two pointers over pairs of squares; Fermat's two-square theorem | 2026-10-22, unaided | owed (code, all three versions) |
